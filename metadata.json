@@ -1,0 +1,6 @@
+{
+  "name": "Banuart LLC",
+  "description": "Официальный сайт BanuArt LLC: профессиональный подъем деревянных домов, ремонт фундаментов любой сложности, пристенный дренаж и капсулирование подполий.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
